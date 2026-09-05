@@ -1,2 +1,2 @@
-Welcome to the CustomPlayerNametags wiki!
+## Wiki Link:
 https://afxplugins.github.io/documentation/customplayernametags/
